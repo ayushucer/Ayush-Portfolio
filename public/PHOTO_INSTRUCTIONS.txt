@@ -1,0 +1,1 @@
+Place Ayush Dubey's profile photo here (for example: ayush-photo.jpg), then set avatarUrl: "/ayush-photo.jpg" inside src/data/resume.ts.
